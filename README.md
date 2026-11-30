@@ -130,7 +130,7 @@ Docker_User_Registration_Using_FastAPI/
 ├── .env.example
 ├── .gitignore
 ├── alembic.ini
-├── Anshu_Singh_Docker_Assignment_Screenshots.pdf
+├── Anshu_Singh_Anshu_Singh_Docker_Assignment_Screenshots.pdf
 ├── docker-compose.yml
 ├── Dockerfile
 ├── README.md
@@ -315,7 +315,7 @@ Tags:
 
 The complete lab evidence (terminal commands, Swagger UI operations, GitHub Actions and Docker Hub) is combined in:
 
-**[Anshu_Singh_Docker_Assignment_Screenshots.pdf](Anshu_Singh_Docker_Assignment_Screenshots.pdf)**
+**[Anshu_Singh_Anshu_Singh_Docker_Assignment_Screenshots.pdf](Anshu_Singh_Anshu_Singh_Docker_Assignment_Screenshots.pdf)**
 
 Included demonstrations:
 
