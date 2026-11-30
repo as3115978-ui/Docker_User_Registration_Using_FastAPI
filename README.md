@@ -215,7 +215,7 @@ A healthy response looks like:
 ```json
 {
   "full_name": "Anshu Singh",
-  "email": "anuj.mhatre@example.com",
+  "email": "as3115978@gmail.com",
   "password": "StrongPassword123!",
   "phone_number": "+919876543210"
 }
@@ -227,7 +227,7 @@ A healthy response looks like:
 {
   "id": 1,
   "full_name": "Anshu Singh",
-  "email": "anuj.mhatre@example.com",
+  "email": "as3115978@gmail.com",
   "phone_number": "+919876543210",
   "created_at": "2026-11-23T08:24:10.373280Z",
   "updated_at": "2026-11-23T08:24:10.373280Z"
