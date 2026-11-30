@@ -7,10 +7,10 @@ A containerized **User Registration & Management REST API** built with **FastAPI
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-5%20passed-2ea44f)
-[![CI](https://github.com/mhatreanuj57-alt/Docker_User_Registration_Using_FastAPI/actions/workflows/main.yml/badge.svg)](https://github.com/mhatreanuj57-alt/Docker_User_Registration_Using_FastAPI/actions/workflows/main.yml)
+[![CI](https://github.com/as3115978-ui/Docker_User_Registration_Using_FastAPI/actions/workflows/main.yml/badge.svg)](https://github.com/as3115978-ui/Docker_User_Registration_Using_FastAPI/actions/workflows/main.yml)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-a18n05%2Fuser--management--api-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/a18n05/user-management-api)
 
-**Author:** Anuj Mhatre
+**Author:** Anshu Singh
 
 ---
 
@@ -130,7 +130,7 @@ Docker_User_Registration_Using_FastAPI/
 ├── .env.example
 ├── .gitignore
 ├── alembic.ini
-├── Anuj_Mhatre_Docker_Assignment_Screenshots.pdf
+├── Anshu_Singh_Docker_Assignment_Screenshots.pdf
 ├── docker-compose.yml
 ├── Dockerfile
 ├── README.md
@@ -214,7 +214,7 @@ A healthy response looks like:
 
 ```json
 {
-  "full_name": "Anuj Mhatre",
+  "full_name": "Anshu Singh",
   "email": "anuj.mhatre@example.com",
   "password": "StrongPassword123!",
   "phone_number": "+919876543210"
@@ -226,7 +226,7 @@ A healthy response looks like:
 ```json
 {
   "id": 1,
-  "full_name": "Anuj Mhatre",
+  "full_name": "Anshu Singh",
   "email": "anuj.mhatre@example.com",
   "phone_number": "+919876543210",
   "created_at": "2026-11-23T08:24:10.373280Z",
@@ -315,7 +315,7 @@ Tags:
 
 The complete lab evidence (terminal commands, Swagger UI operations, GitHub Actions and Docker Hub) is combined in:
 
-**[Anuj_Mhatre_Docker_Assignment_Screenshots.pdf](Anuj_Mhatre_Docker_Assignment_Screenshots.pdf)**
+**[Anshu_Singh_Docker_Assignment_Screenshots.pdf](Anshu_Singh_Docker_Assignment_Screenshots.pdf)**
 
 Included demonstrations:
 
